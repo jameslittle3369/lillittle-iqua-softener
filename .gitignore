@@ -1,0 +1,10 @@
+# Secrets / account data: never commit
+.env
+iqua_tokens.json
+iqua_dump.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
