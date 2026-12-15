@@ -1,0 +1,8 @@
+# iqua_softener.py dependencies
+#   pip install -r requirements.txt
+
+# iQua cloud API + POSTs to sensors-backend-fastapi
+requests>=2.31
+
+# Loads credentials/config from .env
+python-dotenv>=1.0.0
